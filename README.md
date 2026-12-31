@@ -40,10 +40,10 @@ Software Engineer from Egypt working in backend development with **PHP** and **P
 
 | Project | Description |
 |---|---|
-| [upc-erp](https://github.com/eltaron/upc-erp) | ERP/CRM/CMS for construction & real-estate companies, evolved into a multi-tenant SaaS platform |
+| upc-erp | ERP/CRM/CMS for construction & real-estate companies, evolved into a multi-tenant SaaS platform |
 | [dewany](https://github.com/eltaron/dewany) | Archiving, follow-up and meetings system |
 | [kfs_agenda](https://github.com/eltaron/kfs_agenda) | أجندة محافظة كفر الشيخ — Kafr El Sheikh Governorate agenda |
-| [new_kfs_website](https://github.com/eltaron/new_kfs_website) | موقع محافظة كفر الشيخ — Governorate website |
+| new_kfs_website | موقع محافظة كفر الشيخ — Governorate website |
 | [versions](https://github.com/eltaron/versions) | Latest PHP project |
 | [annotation-project](https://github.com/eltaron/annotation-project) | Geo Annotate project |
 
