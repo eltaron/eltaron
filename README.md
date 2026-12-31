@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=eltaron&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eltaron&theme=tokyonight" alt="GitHub Stats"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eltaron&layout=compact&theme=tokyonight" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eltaron&theme=tokyonight" alt="Top Languages"/>
   <img src="https://streak-stats.demolab.com?user=eltaron&theme=tokyonight" alt="GitHub Streak"/>
 </p>
 
@@ -25,7 +25,7 @@
 
 ## 👨‍💻 About — نبذة
 
-Software Engineer from Egypt building **multi-tenant SaaS platforms, ERP/CRM suites, and educational and government portals** — **107+ projects** delivered.
+Software Engineer from Egypt working in backend development with **PHP** and **Python/Django**, building **multi-tenant SaaS platforms, ERP/CRM suites, and educational and government portals** — **107+ projects** delivered.
 
 مهندس برمجيات من مصر، ببني منصات SaaS متعددة الشركات، وأنظمة ERP/CRM، ومنصات تعليمية وحكومية.
 
@@ -54,7 +54,7 @@ Software Engineer from Egypt building **multi-tenant SaaS platforms, ERP/CRM sui
 <p>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
 </p>
 
@@ -92,7 +92,7 @@ Software Engineer from Egypt building **multi-tenant SaaS platforms, ERP/CRM sui
 | 2025 — Present | Kafr El Sheikh Governorate — محافظة كفر الشيخ |
 | 2025 — Present | Codinger |
 
-## 📫 Contact — تواصل
+## 🏅 Certifications — الشهادات<p>  <img src="https://img.shields.io/badge/Meta-Certificates-0082FB?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Certificates"/></p>Meta Certificates — details to be added## 📫 Contact — تواصل
 
 <p align="center">
   <a href="https://grand-mintcream-dotterel-39.hostingersite.com/"><img src="https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
