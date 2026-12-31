@@ -85,7 +85,7 @@ Software Engineer from Egypt working in backend development with **PHP/Laravel**
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 </p>
 
-## 💼 Experience — الخبرة
+## 💼 Current Work — العمل الحالي
 
 | Period | Role |
 |---|---|
