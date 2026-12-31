@@ -92,7 +92,7 @@ Software Engineer from Egypt working in backend development with **PHP/Laravel**
 | 2025 — Present | [Kafr El Sheikh Governorate — محافظة كفر الشيخ](https://kfs.gov.eg) |
 | 2025 — Present | [Codinger](https://codingereg.com) |
 
-<h2>🏅 Certifications — الشهادات</h2><p><img src="https://img.shields.io/badge/Meta-Certificates-0082FB?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Certificates"/></p><p>Meta Certificates — details to be added</p><h2>📫 Contact — تواصل</h2>
+<h2>📫 Contact — تواصل</h2>
 
 <p align="center">
   <a href="https://grand-mintcream-dotterel-39.hostingersite.com/"><img src="https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
