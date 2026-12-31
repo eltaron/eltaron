@@ -25,7 +25,7 @@
 
 ## 👨‍💻 About — نبذة
 
-Software Engineer from Egypt working in backend development with **PHP** and **Python/Django**, building **multi-tenant SaaS platforms, ERP/CRM suites, and educational and government portals** — **107+ projects** delivered.
+Software Engineer from Egypt working in backend development with **PHP/Laravel** and **Python/Django**, building **multi-tenant SaaS platforms, ERP/CRM suites, and educational and government portals** — **107+ projects** delivered.
 
 مهندس برمجيات من مصر، ببني منصات SaaS متعددة الشركات، وأنظمة ERP/CRM، ومنصات تعليمية وحكومية.
 
@@ -52,7 +52,7 @@ Software Engineer from Egypt working in backend development with **PHP** and **P
 **Backend & Data**
 
 <p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
